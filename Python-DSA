@@ -1,0 +1,106 @@
+# ============================
+# 📌 Python DSA Basics
+# ============================
+
+# ---------------------------
+# List in Python
+# ---------------------------
+# ✅ Ordered, Mutable, Allows Duplicates, Can store multiple datatypes
+l1 = [10, 30, 40, 20, 60, 50, 60, 90, 60, 80, 70]
+l2 = [12.99, "danish", True, 30]
+
+# List operations
+l1.append(1111)                # Add element at the end
+print("List after append:", l1)
+
+l2.extend([122, False, 'khatri'])  # Extend list with multiple elements
+print("List after extend:", l2)
+
+l1.insert(1, 'hello')          # Insert element at index 1
+print("List after insert:", l1)
+
+l2.remove(12.99)               # Remove element by value
+print("List after remove:", l2)
+
+print("Access element l1[1]:", l1[1])  # Access element by index
+
+# ---------------------------
+# Tuple in Python
+# ---------------------------
+# ✅ Ordered, Immutable, Allows Duplicates, Can store multiple datatypes
+t1 = (10, 20, 50, 40, 90, 70, 20, 80, 20, 20)
+t2 = ('danish', 12.999, False, 20)
+print("Tuple t1:", t1)
+print("Tuple t2:", t2)
+
+# Tuple operations
+print("Access element t1[2]:", t1[2])         # Access element
+print("Tuple slicing t2[1:3]:", t2[1:3])     # Slicing
+print("Concatenation:", t1 + t2)             # Concatenation
+print("Repetition:", t1 * 2)                 # Repetition
+
+# Tuple functions
+print("Length of t1:", len(t1))              # Length
+print("Max value in t1:", max(t1))           # Max value
+print("Min value in t1:", min(t1))           # Min value
+print("Sum of t1:", sum(t1))                 # Sum of values
+print("Sorted t1:", sorted(t1))              # Sorted list (not tuple)
+
+# Tuple methods
+print("Count occurrences of 20 in t1:", t1.count(20))
+print("Index of 12.999 in t2:", t2.index(12.999))
+
+
+# ---------------------------
+# Set in Python
+# ---------------------------
+# ✅ Unordered, Unique Values Only, Mutable
+s1 = {1, 2, 3, 4, 5}
+s2 = {4, 5, 6, 7, 8}
+
+# Set operations
+print("Union:", s1.union(s2))               # Union
+print("Intersection:", s1.intersection(s2)) # Intersection
+print("Difference:", s1.difference(s2))     # Difference
+
+s1.add(10)                    # Add element
+s2.remove(8)                  # Remove element
+s1.pop()                      # Remove random element
+print("Set s1 after operations:", s1)
+print("Set s2 after operations:", s2)
+
+
+# ---------------------------
+# Dictionary in Python
+# ---------------------------
+# ✅ Unordered, Key-Value Pairs, Keys must be unique
+d1 = {
+    "name": "Danish",
+    "age": 19,
+    "is_student": True,
+    "skills": ["Python", "C++", "ML"]
+}
+
+print("Dictionary:", d1)
+
+# Accessing values
+print("Name:", d1["name"])             # Access by key
+print("Skills:", d1.get("skills"))     # Access using get()
+
+# Adding/Updating values
+d1["age"] = 20                         # Update value
+d1["city"] = "Rajasthan"               # Add new key-value pair
+print("Dictionary after update:", d1)
+
+# Removing values
+d1.pop("is_student")                   # Remove specific key
+print("Dictionary after pop:", d1)
+
+# Dictionary methods
+print("All keys:", d1.keys())          # Get all keys
+print("All values:", d1.values())      # Get all values
+print("All items:", d1.items())        # Get all key-value pairs
+
+# Iterating through dictionary
+for key, value in d1.items():
+    print(f"{key} ➝ {value}")
